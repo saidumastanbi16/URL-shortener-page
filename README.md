@@ -1,116 +1,70 @@
-# URL Shortener Application
+# Getting Started with Create React App
 
-A fully functional React-based URL shortener application that meets all specified requirements.
+This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
 
-## Features
+## Available Scripts
 
-### Core Functionality
-- **Concurrent URL Shortening**: Shorten up to 5 URLs simultaneously
-- **Custom Validity Periods**: Set expiration time in minutes (default: 30 minutes)
-- **Custom Shortcodes**: Optional alphanumeric shortcodes (3-20 characters)
-- **Automatic Shortcode Generation**: Unique 6-character codes when no custom code provided
-- **Client-Side Validation**: Comprehensive input validation before processing
-- **URL Redirection**: Seamless redirection with countdown and manual options
+In the project directory, you can run:
 
-### Pages
-1. **Home Page** (`/`): Main URL shortening interface with form and recent URLs display
-2. **Statistics Page** (`/stats`): Comprehensive view of all shortened URLs with filtering
-3. **Redirect Handler** (`/:shortcode`): Handles shortened URL redirection with expiry checking
+### `npm start`
 
-### Technical Implementation
-- **Extensive Logging**: Custom logging middleware for all operations
-- **Unique Shortcode Management**: Ensures all generated shortcodes are unique
-- **Expiry Management**: Automatic cleanup of expired URLs
-- **Client-Side Storage**: localStorage-based persistence
-- **Responsive Design**: Modern UI with mobile-first approach
+Runs the app in the development mode.\
+Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
 
-## Requirements Compliance
+The page will reload when you make changes.\
+You may also see any lint errors in the console.
 
-### ✅ Mandatory Requirements Met
-- **Logging Integration**: Extensive custom logging middleware throughout the application
-- **React Architecture**: Built as a complete React application
-- **No Authentication**: Pre-authorized access as specified
-- **Shortcode Uniqueness**: Guaranteed unique shortcode generation and validation
-- **Default Validity**: 30-minute default expiration period
-- **Custom Shortcodes**: Support for user-defined alphanumeric shortcodes
-- **Client-Side Routing**: React Router handles redirection and URL management
+### `npm test`
 
-### ✅ Functional Requirements Met
-- **5 Concurrent URLs**: Form supports up to 5 URL inputs simultaneously
-- **Client-Side Validation**: Comprehensive validation before API calls
-- **Results Display**: Shows shortened links with expiry dates and original URLs
-- **Statistics Display**: Complete list of all shortened URLs with metadata
+Launches the test runner in the interactive watch mode.\
+See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
 
-## Installation & Setup
+### `npm run build`
 
-1. **Install Dependencies**:
-   ```bash
-   cd frontend
-   npm install
-   ```
+Builds the app for production to the `build` folder.\
+It correctly bundles React in production mode and optimizes the build for the best performance.
 
-2. **Start Development Server**:
-   ```bash
-   npm start
-   ```
+The build is minified and the filenames include the hashes.\
+Your app is ready to be deployed!
 
-3. **Access Application**:
-   - Home: http://localhost:3000
-   - Statistics: http://localhost:3000/stats
-   - Shortened URLs: http://localhost:3000/{shortcode}
+See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
 
-## Usage
+### `npm run eject`
 
-### Creating Shortened URLs
-1. Navigate to the home page
-2. Enter up to 5 URLs in the form
-3. Optionally set validity periods (in minutes)
-4. Optionally provide custom shortcodes
-5. Click "Shorten URLs" to process
+**Note: this is a one-way operation. Once you `eject`, you can't go back!**
 
-### Viewing Statistics
-1. Click "View Statistics" from the home page
-2. See all shortened URLs with status, creation date, and expiry
-3. Copy shortened URLs to clipboard
-4. Clear all URLs if needed
+If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
 
-### Using Shortened URLs
-1. Access any shortened URL: `http://localhost:3000/{shortcode}`
-2. View countdown and destination
-3. Automatic redirect after 5 seconds or click "Go Now"
-4. Handle expired/invalid URLs gracefully
+Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
 
-## Architecture
+You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
 
-### Components
-- **App**: Main router and application shell
-- **Home**: URL shortening interface
-- **Stats**: Statistics and management page
-- **UrlForm**: Multi-URL input form with validation
-- **UrlList**: Display component for shortened URLs
-- **RedirectHandler**: Manages shortened URL redirection
+## Learn More
 
-### Utilities
-- **Logger**: Extensive logging middleware
-- **Validate**: Client-side validation functions
-- **Storage**: localStorage management with uniqueness checking
+You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
 
-### Styling
-- Modern gradient design with responsive layout
-- Card-based UI components
-- Smooth animations and transitions
-- Mobile-optimized interface
+To learn React, check out the [React documentation](https://reactjs.org/).
 
-## Design Decisions
+### Code Splitting
 
-1. **Client-Side Storage**: Used localStorage for simplicity and session persistence
-2. **Logging Strategy**: Comprehensive logging for all operations as required
-3. **Validation Approach**: Multi-layer validation with user-friendly error messages
-4. **UI/UX Design**: Modern, intuitive interface with clear visual feedback
-5. **Routing Strategy**: React Router for client-side URL management and redirection
+This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
 
-## Time Investment
-Completed within the 2-hour time limit with full functionality and modern UI design.
+### Analyzing the Bundle Size
 
-## Production Readiness
-The application includes robust error handling, comprehensive logging, input validation, and responsive design suitable for production deployment.
+This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+
+### Making a Progressive Web App
+
+This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+
+### Advanced Configuration
+
+This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+
+### Deployment
+
+This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+
+### `npm run build` fails to minify
+
+This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
